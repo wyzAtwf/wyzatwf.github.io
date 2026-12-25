@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="把操作过程中的阶段进展转化为奖励信号，帮助机器人在任务完成前学到有用的动作。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="PG-FPO 在线强化学习 · 王远志">
+  <meta property="og:description" content="把操作过程中的阶段进展转化为奖励信号，帮助机器人在任务完成前学到有用的动作。">
+  <title>PG-FPO 在线强化学习 · 王远志</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="policy.html">
+  <link rel="alternate" hreflang="en" href="policy-en.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html#home" aria-label="王远志，返回首页"><img src="assets/yuanzhi.jpg" width="48" height="48" alt="" class="avatar"><span>Yuanzhi Wang</span></a>
+    <nav id="nav" aria-label="主导航">
+      <a href="index.html#home" >关于我</a>
+      <a href="index.html#projects" aria-current="location">科研与项目</a>
+      <a href="index.html#experience" >个人经历</a>
+      <a href="index.html#skills" >技能</a>
+      <a href="index.html#honors" >荣誉奖项</a>
+      <a href="index.html#contact" >联系我</a>
+    </nav>
+    <div class="tools">
+      <a id="switch" href="policy-en.html" aria-label="Switch to English" hreflang="en">
+        <svg class="icon icon-language" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="M2.7 12h18.6M12 2.7c5.1 5 5.1 13.6 0 18.6-5.1-5-5.1-13.6 0-18.6Z"/></svg><span class="current" lang="zh-CN">中</span><span class="divide">/</span><span class="" lang="en">EN</span>
+      </a>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="网站导航"><svg class="icon icon-menu" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon icon-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap detail policy">
+    <a class="back" href="index.html#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回科研与项目</a>
+    <article>
+      <header class="detail-head">
+        <div>
+          <div class="meta"><span class="badge">科研</span><span class="date">2025.09 – 2026.10</span></div>
+          <h1>PG-FPO 在线强化学习</h1>
+          <p>用任务进度引导视觉语言动作模型的在线强化学习</p>
+          <p class="role">硕士阶段研究</p>
+          <ul class="tags"><li>SmolVLA</li><li>PyTorch</li><li>LIBERO</li><li>Flow Matching</li><li>PPO</li></ul>
+        </div>
+        <img src="assets/policy.webp" width="960" height="540" alt="机械臂抓取蓝色方块的动作轨迹示意图">
+      </header>
+      <div class="article-body">
+        <h2>机器人还差一步才成功，能从这次尝试中学到什么？</h2>
+        <p>以把物体放到指定位置为例，机械臂可能已经抓住物体，却在放下时偏离了目标。如果只在最终成功时给奖励，这次尝试和完全没碰到物体的尝试得到的反馈一样。我研究的是如何把两者之间的差别用到策略训练中。</p>
+        <h3>描述任务进度</h3>
+        <p>我结合 LIBERO 的任务谓词和物理交互线索，构建可跨任务复用的进度模板。相邻状态的势函数变化提供额外奖励，并对任务终止和超时截断分别处理。</p>
+        <h3>更新动作策略</h3>
+        <p>我冻结了 SmolVLA 的视觉语言骨干，在动作块的首个动作上计算条件流匹配损失。训练时使用共享采样估计似然比，再通过逐样本裁剪和 KL 早停约束动作专家的更新幅度。</p>
+        <h3>检验进展能否转化为成功</h3>
+        <p>我在 LIBERO 的四个任务套件中比较了基础策略、VLA-RL 和 Sparse-FPO，并分别调整奖励塑形强度和似然比形式。除了任务成功率，还对照轨迹进度与各阶段的完成情况。推理时，策略只使用观测信息。</p>
+      </div>
+    </article>
+    <div class="detail-foot">
+      <a class="back" href="index.html#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回项目列表</a>
+      <a class="next" href="humanoid.html"><span>下一个项目</span>Unitree G1 人形机器人部署<svg class="icon icon-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer">
+  <span>© 2026 Yuanzhi Wang</span>
+  <a href="#main">回到顶部<svg class="icon icon-up" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Segmenting characters and training separate recognizers for Chinese characters and alphanumeric symbols.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="License plate recognition · Yuanzhi Wang">
+  <meta property="og:description" content="Segmenting characters and training separate recognizers for Chinese characters and alphanumeric symbols.">
+  <title>License plate recognition · Yuanzhi Wang</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="plate.html">
+  <link rel="alternate" hreflang="en" href="plate-en.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="en.html#home" aria-label="Yuanzhi Wang, home"><img src="assets/yuanzhi.jpg" width="48" height="48" alt="" class="avatar"><span>Yuanzhi Wang</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="en.html#home" >About</a>
+      <a href="en.html#projects" aria-current="location">Projects</a>
+      <a href="en.html#experience" >Experience</a>
+      <a href="en.html#skills" >Skills</a>
+      <a href="en.html#honors" >Honors</a>
+      <a href="en.html#contact" >Contact</a>
+    </nav>
+    <div class="tools">
+      <a id="switch" href="plate.html" aria-label="切换为中文" hreflang="zh-CN">
+        <svg class="icon icon-language" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="M2.7 12h18.6M12 2.7c5.1 5 5.1 13.6 0 18.6-5.1-5-5.1-13.6 0-18.6Z"/></svg><span class="" lang="zh-CN">中</span><span class="divide">/</span><span class="current" lang="en">EN</span>
+      </a>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon icon-menu" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon icon-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap detail plate">
+    <a class="back" href="en.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>Back to projects</a>
+    <article>
+      <header class="detail-head">
+        <div>
+          <div class="meta"><span class="badge">Coursework</span><span class="date">2024.04 – 2024.05</span></div>
+          <h1>License plate recognition</h1>
+          <p>Combining image processing with convolutional neural networks</p>
+          <p class="role">Individual undergraduate project</p>
+          <ul class="tags"><li>CNN</li><li>Image processing</li><li>Character recognition</li></ul>
+        </div>
+        <img src="assets/plate.webp" width="960" height="540" alt="An illustration of a car and a segmented license plate">
+      </header>
+      <div class="article-body">
+        <h2>How does a plate image become a string of characters?</h2>
+        <p>I built this undergraduate project to learn how image processing and neural networks fit together. I split the task into locating individual characters and then recognizing each cropped image.</p>
+        <h3>Preprocessing and segmentation</h3>
+        <p>I converted each extracted plate image to grayscale and segmented it into character crops for classification.</p>
+        <h3>Training two recognizers</h3>
+        <p>I built separate CNNs for Chinese characters and alphanumeric symbols, then varied the training parameters and compared recognition accuracy.</p>
+      </div>
+    </article>
+    <div class="detail-foot">
+      <a class="back" href="en.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>All projects</a>
+      <a class="next" href="player-en.html"><span>Next project</span>STM32 music player<svg class="icon icon-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer">
+  <span>© 2026 Yuanzhi Wang</span>
+  <a href="#main">Back to top<svg class="icon icon-up" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+</footer>
+</body>
+</html>

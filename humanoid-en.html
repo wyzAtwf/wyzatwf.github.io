@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Connecting simulation, policy learning and whole-body control for parcel handling on a humanoid.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Deploying policies on Unitree G1 · Yuanzhi Wang">
+  <meta property="og:description" content="Connecting simulation, policy learning and whole-body control for parcel handling on a humanoid.">
+  <title>Deploying policies on Unitree G1 · Yuanzhi Wang</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="humanoid.html">
+  <link rel="alternate" hreflang="en" href="humanoid-en.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="en.html#home" aria-label="Yuanzhi Wang, home"><img src="assets/yuanzhi.jpg" width="48" height="48" alt="" class="avatar"><span>Yuanzhi Wang</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="en.html#home" >About</a>
+      <a href="en.html#projects" aria-current="location">Projects</a>
+      <a href="en.html#experience" >Experience</a>
+      <a href="en.html#skills" >Skills</a>
+      <a href="en.html#honors" >Honors</a>
+      <a href="en.html#contact" >Contact</a>
+    </nav>
+    <div class="tools">
+      <a id="switch" href="humanoid.html" aria-label="切换为中文" hreflang="zh-CN">
+        <svg class="icon icon-language" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="M2.7 12h18.6M12 2.7c5.1 5 5.1 13.6 0 18.6-5.1-5-5.1-13.6 0-18.6Z"/></svg><span class="" lang="zh-CN">中</span><span class="divide">/</span><span class="current" lang="en">EN</span>
+      </a>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon icon-menu" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon icon-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap detail humanoid">
+    <a class="back" href="en.html#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>Back to projects</a>
+    <article>
+      <header class="detail-head">
+        <div>
+          <div class="meta"><span class="badge">Internship</span><span class="date">2026.10 – 2026.12</span></div>
+          <h1>Deploying policies on Unitree G1</h1>
+          <p>From simulation to real-world parcel handling</p>
+          <p class="role">Robotics algorithms intern</p>
+          <ul class="tags"><li>MuJoCo</li><li>VLA</li><li>PPO</li><li>Unitree G1</li></ul>
+        </div>
+        <img src="assets/humanoid.webp" width="960" height="540" alt="A concept illustration of a humanoid carrying a parcel">
+      </header>
+      <div class="article-body">
+        <h2>How does a simulated carrying task transfer to a real robot?</h2>
+        <p>During my internship at Hunan Xingtai Qiyuan Technology Co., Ltd., I worked on algorithms for the Unitree G1 humanoid. Carrying a box requires the robot to interpret the task, locate the parcel and coordinate its arms with the rest of its body.</p>
+        <h3>Preparing training data</h3>
+        <p>I helped build a data pipeline spanning MuJoCo and the physical robot. I prepared manipulation trajectories and used a reinforcement learning policy to generate additional demonstrations in simulation.</p>
+        <h3>Connecting models and controllers</h3>
+        <p>I worked on training and deploying a vision-language-action policy, connected task planning and action prediction to low-level control, and checked execution using visual feedback on the robot.</p>
+      </div>
+    </article>
+    <div class="detail-foot">
+      <a class="back" href="en.html#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>All projects</a>
+      <a class="next" href="bearing-en.html"><span>Next project</span>Fault detection in train bearings<svg class="icon icon-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer">
+  <span>© 2026 Yuanzhi Wang</span>
+  <a href="#main">Back to top<svg class="icon icon-up" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+</footer>
+</body>
+</html>

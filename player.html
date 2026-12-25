@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="连接触摸屏、音频和显示模块，在单片机上实现播放、调速与收藏。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="STM32 触控音乐播放器 · 王远志">
+  <meta property="og:description" content="连接触摸屏、音频和显示模块，在单片机上实现播放、调速与收藏。">
+  <title>STM32 触控音乐播放器 · 王远志</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="player.html">
+  <link rel="alternate" hreflang="en" href="player-en.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html#home" aria-label="王远志，返回首页"><img src="assets/yuanzhi.jpg" width="48" height="48" alt="" class="avatar"><span>Yuanzhi Wang</span></a>
+    <nav id="nav" aria-label="主导航">
+      <a href="index.html#home" >关于我</a>
+      <a href="index.html#projects" aria-current="location">科研与项目</a>
+      <a href="index.html#experience" >个人经历</a>
+      <a href="index.html#skills" >技能</a>
+      <a href="index.html#honors" >荣誉奖项</a>
+      <a href="index.html#contact" >联系我</a>
+    </nav>
+    <div class="tools">
+      <a id="switch" href="player-en.html" aria-label="Switch to English" hreflang="en">
+        <svg class="icon icon-language" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="M2.7 12h18.6M12 2.7c5.1 5 5.1 13.6 0 18.6-5.1-5-5.1-13.6 0-18.6Z"/></svg><span class="current" lang="zh-CN">中</span><span class="divide">/</span><span class="" lang="en">EN</span>
+      </a>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="网站导航"><svg class="icon icon-menu" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon icon-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap detail player">
+    <a class="back" href="index.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回科研与项目</a>
+    <article>
+      <header class="detail-head">
+        <div>
+          <div class="meta"><span class="badge">课程</span><span class="date">2023.10 – 2023.11</span></div>
+          <h1>STM32 触控音乐播放器</h1>
+          <p>基于 STM32F407 的嵌入式音频播放系统</p>
+          <p class="role">本科独立项目</p>
+          <ul class="tags"><li>STM32F407</li><li>C</li><li>TFT LCD</li><li>MP3 / WAV</li></ul>
+        </div>
+        <img src="assets/player.webp" width="960" height="540" alt="单片机、扬声器与触控屏的示意图">
+      </header>
+      <div class="article-body">
+        <h2>如何在一块开发板上操作音乐播放器？</h2>
+        <p>在嵌入式系统课程中，我独立完成了一套触控音乐播放器，把文件处理、外设驱动和触屏交互放到同一块微控制器上。</p>
+        <h3>连接外设</h3>
+        <p>我以 STM32F407 为核心，接入模数转换模块、蜂鸣器、TFT LCD 液晶屏和数码管显示模块。</p>
+        <h3>实现播放控制</h3>
+        <p>我编写了 MP3 和 WAV 音频文件的处理逻辑，并将触屏操作映射到播放、暂停、倍速和收藏功能。</p>
+      </div>
+    </article>
+    <div class="detail-foot">
+      <a class="back" href="index.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回项目列表</a>
+      <a class="next" href="policy.html"><span>下一个项目</span>PG-FPO 在线强化学习<svg class="icon icon-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer">
+  <span>© 2026 Yuanzhi Wang</span>
+  <a href="#main">回到顶部<svg class="icon icon-up" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+</footer>
+</body>
+</html>

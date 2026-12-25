@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="将车牌切分为单个字符，分别训练汉字与字母数字识别模型。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="基于 CNN 的车牌识别 · 王远志">
+  <meta property="og:description" content="将车牌切分为单个字符，分别训练汉字与字母数字识别模型。">
+  <title>基于 CNN 的车牌识别 · 王远志</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="plate.html">
+  <link rel="alternate" hreflang="en" href="plate-en.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html#home" aria-label="王远志，返回首页"><img src="assets/yuanzhi.jpg" width="48" height="48" alt="" class="avatar"><span>Yuanzhi Wang</span></a>
+    <nav id="nav" aria-label="主导航">
+      <a href="index.html#home" >关于我</a>
+      <a href="index.html#projects" aria-current="location">科研与项目</a>
+      <a href="index.html#experience" >个人经历</a>
+      <a href="index.html#skills" >技能</a>
+      <a href="index.html#honors" >荣誉奖项</a>
+      <a href="index.html#contact" >联系我</a>
+    </nav>
+    <div class="tools">
+      <a id="switch" href="plate-en.html" aria-label="Switch to English" hreflang="en">
+        <svg class="icon icon-language" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="M2.7 12h18.6M12 2.7c5.1 5 5.1 13.6 0 18.6-5.1-5-5.1-13.6 0-18.6Z"/></svg><span class="current" lang="zh-CN">中</span><span class="divide">/</span><span class="" lang="en">EN</span>
+      </a>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="网站导航"><svg class="icon icon-menu" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon icon-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap detail plate">
+    <a class="back" href="index.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回科研与项目</a>
+    <article>
+      <header class="detail-head">
+        <div>
+          <div class="meta"><span class="badge">课程</span><span class="date">2024.04 – 2024.05</span></div>
+          <h1>基于 CNN 的车牌识别</h1>
+          <p>把图像处理与卷积神经网络用在字符识别中</p>
+          <p class="role">本科独立项目</p>
+          <ul class="tags"><li>CNN</li><li>图像处理</li><li>字符识别</li></ul>
+        </div>
+        <img src="assets/plate.webp" width="960" height="540" alt="汽车与车牌字符分割的概念插画">
+      </header>
+      <div class="article-body">
+        <h2>一张车牌照片如何变成一串字符？</h2>
+        <p>这是我本科阶段独立完成的一次深度学习练习。我把问题拆成两个步骤，先确定每个字符的图像范围，再判断每一小块里写的是什么。</p>
+        <h3>预处理与分割</h3>
+        <p>对提取到的车牌图像进行灰度处理和分割，把整块车牌拆为单字符图像，作为分类网络的输入。</p>
+        <h3>分开训练两类识别器</h3>
+        <p>我分别搭建汉字分类网络和字母数字分类网络，调整训练参数，通过识别准确率对照不同设置的表现。</p>
+      </div>
+    </article>
+    <div class="detail-foot">
+      <a class="back" href="index.html?all=1#projects"><svg class="icon icon-arrow" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>返回项目列表</a>
+      <a class="next" href="player.html"><span>下一个项目</span>STM32 触控音乐播放器<svg class="icon icon-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer">
+  <span>© 2026 Yuanzhi Wang</span>
+  <a href="#main">回到顶部<svg class="icon icon-up" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+</footer>
+</body>
+</html>
